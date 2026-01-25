@@ -1,12 +1,29 @@
 import { motion } from "framer-motion";
-import { Heart } from "lucide-react";
+import { Heart, ArrowUp } from "lucide-react";
 
 export const Footer = () => {
   const currentYear = new Date().getFullYear();
 
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   return (
-    <footer className="py-8 border-t border-border">
-      <div className="container mx-auto px-6">
+    <footer className="py-8 border-t border-border relative">
+      {/* Scroll to top arrow */}
+      <motion.button
+        onClick={scrollToTop}
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        whileHover={{ scale: 1.1, y: -2 }}
+        whileTap={{ scale: 0.9 }}
+        className="absolute -top-6 left-1/2 -translate-x-1/2 p-3 rounded-full bg-primary text-primary-foreground shadow-lg hover:shadow-xl transition-all glow-effect"
+        aria-label="Scroll to top"
+      >
+        <ArrowUp size={20} />
+      </motion.button>
+
+      <div className="container mx-auto px-6 mt-4">
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <motion.a
             href="#"
