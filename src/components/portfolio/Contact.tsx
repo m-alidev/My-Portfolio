@@ -38,9 +38,9 @@ export const Contact = () => {
   };
 
   const contactInfo = [
-    { icon: Mail, label: "Email", value: "hello@developer.com", href: "mailto:hello@developer.com" },
-    { icon: Phone, label: "Phone", value: "+1 (555) 123-4567", href: "tel:+15551234567" },
-    { icon: MapPin, label: "Location", value: "San Francisco, CA", href: "#" },
+    { icon: Mail, label: "Email", value: "muhammadalidev73@gmail.com", href: "mailto:muhammadalidev73@gmail.com" },
+    { icon: Phone, label: "Phone", value: "+92 302 1540073", href: "tel:+923021540073" },
+    { icon: MapPin, label: "Location", value: "Lahore, Punjab, Pakistan", href: "#" },
   ];
 
   const socialLinks = [
