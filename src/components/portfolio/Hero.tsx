@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowDown, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowDown, Download, Github, Linkedin, Mail } from "lucide-react";
 
 export const Hero = () => {
   return (
@@ -32,10 +32,9 @@ export const Hero = () => {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight"
           >
-            I Build{" "}
-            <span className="gradient-text">Mobile Apps</span>
+            Hi, I'm <span className="gradient-text">Ali</span>
             <br />
-            That Users Love
+            Software Engineer
           </motion.h1>
 
           <motion.p
@@ -53,24 +52,36 @@ export const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12"
+            className="flex flex-col gap-4 justify-center items-center mb-12"
           >
+            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+              <motion.a
+                href="#projects"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                className="px-8 py-4 rounded-full font-semibold text-primary-foreground transition-all duration-300 glow-effect"
+                style={{ background: "var(--gradient-primary)" }}
+              >
+                View My Work
+              </motion.a>
+              <motion.a
+                href="#contact"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                className="px-8 py-4 rounded-full font-semibold gradient-border hover-glow"
+              >
+                <span className="text-foreground">Let's Talk</span>
+              </motion.a>
+            </div>
             <motion.a
-              href="#projects"
+              href="/Ali-Resume.pdf"
+              download
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="px-8 py-4 rounded-full font-semibold text-primary-foreground transition-all duration-300 glow-effect"
-              style={{ background: "var(--gradient-primary)" }}
+              className="px-8 py-4 rounded-full font-semibold bg-muted/60 text-foreground border border-border hover:bg-muted transition-colors inline-flex items-center gap-2"
             >
-              View My Work
-            </motion.a>
-            <motion.a
-              href="#contact"
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              className="px-8 py-4 rounded-full font-semibold gradient-border hover-glow"
-            >
-              <span className="text-foreground">Let's Talk</span>
+              Download Resume
+              <Download size={18} />
             </motion.a>
           </motion.div>
 
@@ -81,9 +92,9 @@ export const Hero = () => {
             className="flex justify-center gap-6"
           >
             {[
-              { icon: Github, href: "https://github.com", label: "GitHub" },
-              { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
-              { icon: Mail, href: "mailto:hello@developer.com", label: "Email" },
+              { icon: Github, href: "https://github.com/m-alidev", label: "GitHub" },
+              { icon: Linkedin, href: "https://www.linkedin.com/in/muhammad-ali-821b06245/", label: "LinkedIn" },
+              { icon: Mail, href: "https://mail.google.com/mail/?view=cm&fs=1&to=muhammadalidev73@gmail.com", label: "Email" },
             ].map((social) => (
               <motion.a
                 key={social.label}

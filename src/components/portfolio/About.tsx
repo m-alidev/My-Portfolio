@@ -4,10 +4,10 @@ import { useRef } from "react";
 import { Code2, Smartphone, Rocket, Coffee } from "lucide-react";
 
 const stats = [
-  { value: "5+", label: "Years Experience" },
   { value: "20+", label: "Apps Delivered" },
-  { value: "50+", label: "Happy Clients" },
-  { value: "100%", label: "Commitment" },
+  { value: "30+", label: "Features Built" },
+  { value: "10+", label: "Technologies Used" },
+  { value: "100%", label: "Project Dedication" },
 ];
 
 const highlights = [
@@ -50,7 +50,7 @@ export const About = () => {
             About <span className="gradient-text">Me</span>
           </h2>
           <p className="section-subheading mx-auto">
-            Passionate about building digital experiences that make a difference
+            Focused on building mobile apps that users enjoy and businesses trust
           </p>
         </motion.div>
 
@@ -68,7 +68,7 @@ export const About = () => {
                 feel truly native on both iOS and Android.
               </p>
               <p className="text-lg leading-relaxed">
-                My journey has taken me through the complete app lifecycle — from 
+                I work through the complete app lifecycle — from 
                 initial concept and architecture to deployment on the <span className="text-foreground font-medium">App Store</span> and 
                 <span className="text-foreground font-medium"> Google Play Store</span>. I've worked extensively 
                 with <span className="text-primary font-medium">Firebase</span>, <span className="text-primary font-medium">Supabase</span>, 

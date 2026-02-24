@@ -1,11 +1,67 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef, useState } from "react";
-import { ExternalLink, Github, Smartphone, Globe, Apple, PlayCircle } from "lucide-react";
+import { ExternalLink, Github, Smartphone, Globe, Apple, PlayCircle, ArrowRight } from "lucide-react";
 
 const projects = [
-  {
+   {
     id: 1,
+    title: "Azon App",
+    platform: "iOS & Android",
+    description:
+      "Created a marketplace mobile application bridging buyers and shop owners with product browsing, shop discovery, and user interaction.",
+    image: "https://images.unsplash.com/photo-1556740749-887f6717d7e4?w=600&h=400&fit=crop",
+    technologies: ["React Native", "JavaScript", "Firebase", "UI/UX"],
+    features: ["Buyer & Vendor Marketplace", "Product Browsing", "Shop Discovery", "Performance Optimization"],
+    links: {
+      appStore: "#",
+      playStore: "#",
+    },
+  },
+  {
+    id: 2,
+    title: "CV Recruits",
+    platform: "iOS & Android",
+    description:
+      "Developed a mobile platform connecting coaches and athletes with profile creation, discovery, and communication for recruitment and talent matching.",
+    image: "https://images.unsplash.com/photo-1521412644187-c49fa049e84d?w=600&h=400&fit=crop",
+    technologies: ["React Native", "JavaScript", "REST APIs", "Firebase"],
+    features: ["Coach & Athlete Profiles", "Discovery & Matching", "In-app Communication", "Scalable Architecture"],
+    links: {
+      appStore: "#",
+      playStore: "#",
+    },
+  },
+  {
+    id: 3,
+    title: "MNI Bolton",
+    platform: "iOS & Android",
+    description:
+      "Developed a community-focused mosque app with prayer-related information, announcements, and mosque updates through a clean and accessible interface.",
+    image: "https://images.unsplash.com/photo-1544427920-c49ccfb85579?w=600&h=400&fit=crop",
+    technologies: ["React Native", "JavaScript", "Firebase", "OneSignal"],
+    features: ["Prayer Information", "Announcements", "Mosque Updates", "Accessible UI"],
+    links: {
+      appStore: "#",
+      playStore: "#",
+    },
+  },
+  {
+    id: 4,
+    title: "WISE Mosque",
+    platform: "iOS & Android",
+    description:
+      "Built an Islamic community app to improve communication between mosque management and the community through events, notifications, and religious content.",
+    image: "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600&h=400&fit=crop",
+    technologies: ["React Native", "JavaScript", "Firebase", "OneSignal"],
+    features: ["Events & Notifications", "Religious Information", "Structured Content", "Responsive UX"],
+    links: {
+      appStore: "#",
+      playStore: "#",
+    },
+  },
+  {
+    id: 5,
     title: "FitTrack Pro",
     platform: "iOS & Android",
     description: "A comprehensive fitness tracking app with workout plans, progress analytics, and social features. Built with React Native and Firebase for real-time sync.",
@@ -19,7 +75,7 @@ const projects = [
     },
   },
   {
-    id: 2,
+    id: 6,
     title: "QuickPay Wallet",
     platform: "iOS & Android",
     description: "A secure mobile payment solution with biometric authentication, QR payments, and transaction history. Integrated with multiple payment gateways.",
@@ -32,7 +88,7 @@ const projects = [
     },
   },
   {
-    id: 3,
+    id: 7,
     title: "TravelMate",
     platform: "iOS & Android",
     description: "An intelligent travel companion app featuring trip planning, local recommendations, and real-time flight tracking with offline support.",
@@ -45,7 +101,7 @@ const projects = [
     },
   },
   {
-    id: 4,
+    id: 8,
     title: "EduLearn Platform",
     platform: "Web",
     description: "A modern e-learning platform with interactive courses, progress tracking, and live sessions. Built with Next.js and real-time features.",
@@ -58,7 +114,7 @@ const projects = [
     },
   },
   {
-    id: 5,
+    id: 9,
     title: "HealthHub",
     platform: "iOS & Android",
     description: "A telehealth application connecting patients with doctors for virtual consultations, prescription management, and health monitoring.",
@@ -71,7 +127,7 @@ const projects = [
     },
   },
   {
-    id: 6,
+    id: 10,
     title: "TaskFlow",
     platform: "Web & Mobile",
     description: "A productivity suite with task management, team collaboration, and time tracking. Seamless sync between web and mobile platforms.",
@@ -92,10 +148,12 @@ export const Projects = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
   const [activeFilter, setActiveFilter] = useState("All");
+  const [showAllProjects, setShowAllProjects] = useState(false);
 
   const filteredProjects = projects.filter(
     (project) => activeFilter === "All" || project.platform === activeFilter
   );
+  const visibleProjects = showAllProjects ? filteredProjects : filteredProjects.slice(0, 6);
 
   return (
     <section id="projects" className="py-24 relative" ref={ref}>
@@ -124,7 +182,10 @@ export const Projects = () => {
           {filters.map((filter) => (
             <button
               key={filter}
-              onClick={() => setActiveFilter(filter)}
+              onClick={() => {
+                setActiveFilter(filter);
+                setShowAllProjects(false);
+              }}
               className={`px-5 py-2 rounded-full text-sm font-medium transition-all duration-300 ${
                 activeFilter === filter
                   ? "bg-primary text-primary-foreground glow-effect"
@@ -138,7 +199,7 @@ export const Projects = () => {
 
         {/* Projects Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {filteredProjects.map((project, index) => (
+          {visibleProjects.map((project, index) => (
             <motion.article
               key={project.id}
               initial={{ opacity: 0, y: 40 }}
@@ -240,6 +301,26 @@ export const Projects = () => {
             </motion.article>
           ))}
         </div>
+
+        {filteredProjects.length > 6 && (
+          <div className="mt-12 flex justify-center">
+            <button
+              onClick={() => setShowAllProjects((prev) => !prev)}
+              className="px-8 py-3 rounded-full font-semibold gradient-border hover-glow"
+            >
+              <span className="text-foreground inline-flex items-center gap-2">
+                {showAllProjects ? (
+                  "Show Less"
+                ) : (
+                  <>
+                    All Projects
+                    <ArrowRight size={20} />
+                  </>
+                )}
+              </span>
+            </button>
+          </div>
+        )}
       </div>
     </section>
   );
