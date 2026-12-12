@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { Code2, Smartphone, Rocket, Coffee } from "lucide-react";
+import { Code2, Smartphone, Rocket, Database } from "lucide-react";
 
 const stats = [
   { value: "20+", label: "Apps Delivered" },
@@ -13,23 +13,23 @@ const stats = [
 const highlights = [
   {
     icon: Smartphone,
-    title: "Mobile First",
-    description: "Crafting native-quality experiences with React Native",
+    title: "Mobile Development",
+    description: "Building cross-platform iOS and Android applications with React Native.",
   },
   {
     icon: Code2,
-    title: "Clean Code",
-    description: "Writing maintainable, scalable, and efficient code",
+    title: "Frontend Engineering",
+    description: "Creating responsive interfaces with React.js, JavaScript, and reusable components.",
+  },
+  {
+    icon: Database,
+    title: "Backend Integration",
+    description: "Integrating REST APIs, Firebase, Supabase, and backend services into applications.",
   },
   {
     icon: Rocket,
-    title: "Fast Delivery",
-    description: "From concept to App Store in record time",
-  },
-  {
-    icon: Coffee,
-    title: "Passionate",
-    description: "Turning caffeine into beautiful applications",
+    title: "Product Development",
+    description: "Turning ideas and requirements into practical, user-focused applications.",
   },
 ];
 
@@ -50,7 +50,7 @@ export const About = () => {
             About <span className="gradient-text">Me</span>
           </h2>
           <p className="section-subheading mx-auto">
-            Focused on building mobile apps that users enjoy and businesses trust
+            Building modern mobile applications from development through release
           </p>
         </motion.div>
 
@@ -62,22 +62,13 @@ export const About = () => {
           >
             <div className="space-y-6 text-muted-foreground">
               <p className="text-lg leading-relaxed">
-                Hey there! I'm a <span className="text-foreground font-medium">Software Engineer</span> with 
-                a deep passion for mobile app development. I specialize in building 
-                cross-platform applications using <span className="text-primary font-medium">React Native</span> that 
-                feel truly native on both iOS and Android.
+                Hey there! I'm a <span className="text-foreground font-medium">Software Engineer</span> with <span className="text-foreground font-medium">Bachelor's</span> and <span className="text-foreground font-medium">Master's</span> degrees in Software Engineering. I specialize in <span className="text-primary font-medium">React Native</span>, developing modern, scalable cross-platform mobile applications for iOS and Android.
               </p>
               <p className="text-lg leading-relaxed">
-                I work through the complete app lifecycle — from 
-                initial concept and architecture to deployment on the <span className="text-foreground font-medium">App Store</span> and 
-                <span className="text-foreground font-medium"> Google Play Store</span>. I've worked extensively 
-                with <span className="text-primary font-medium">Firebase</span>, <span className="text-primary font-medium">Supabase</span>, 
-                and <span className="text-primary font-medium">Redux</span> to create robust, real-time applications.
+                My technical expertise includes <span className="text-primary font-medium">React Native, JavaScript, React.js, Firebase, Supabase, Redux, and REST API integration</span>. I focus on building responsive interfaces, reusable components, seamless functionality, and reliable application experiences.
               </p>
               <p className="text-lg leading-relaxed">
-                When I'm not coding, you'll find me exploring new technologies, 
-                contributing to open source, or mentoring aspiring developers. 
-                I believe in writing code that not only works but is a joy to maintain.
+                Beyond development, I also work on the complete app publishing process, including deploying applications to <span className="text-foreground font-medium">Google Play Store and Apple App Store</span>, app submission, release management, and <span className="text-primary font-medium">App Store Optimization (ASO)</span> to improve app visibility and discoverability.
               </p>
             </div>
 

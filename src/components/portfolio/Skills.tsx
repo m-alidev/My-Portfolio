@@ -14,9 +14,9 @@ const skillCategories = [
       "Firebase",
       "Supabase",
       "OneSignal",
+      "Expo",
       "App Store Publishing",
       "Play Store Publishing",
-      "Expo",
     ],
   },
   {

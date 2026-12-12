@@ -21,8 +21,21 @@ export const Hero = () => {
             transition={{ duration: 0.6 }}
             className="mb-6"
           >
-            <span className="inline-block px-4 py-2 rounded-full text-sm font-medium bg-primary/10 text-primary border border-primary/20">
-              Available for Freelance Projects
+            <span className="inline-flex items-center gap-3 px-5 py-3 rounded-full text-sm md:text-base font-medium bg-primary/10 text-primary border border-primary/30 shadow-[0_0_24px_hsl(199_89%_48%/.12)]">
+              <span
+                aria-hidden="true"
+                style={{
+                  display: "inline-block",
+                  width: 10,
+                  height: 10,
+                  minWidth: 10,
+                  borderRadius: "50%",
+                  backgroundColor: "#22c55e",
+                  boxShadow: "0 0 12px rgba(34, 197, 94, 0.9)",
+                  flexShrink: 0,
+                }}
+              />
+              Availability: Open to Professional Opportunities
             </span>
           </motion.div>
 
@@ -43,9 +56,7 @@ export const Hero = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto"
           >
-            Software Engineer specializing in React Native & Full-Stack Development. 
-            I transform ideas into polished, high-performance mobile applications 
-            that stand out in the App Store & Google Play.
+            As a <span className="gradient-text font-semibold">Mobile App</span> developer specializing in <span className="gradient-text font-semibold">React Native</span>, I build high-performance applications with seamless user experiences. From development and backend integration to <span className="gradient-text font-semibold">App Store and Google Play</span> deployment and <span className="gradient-text font-semibold">App Store Optimization (ASO)</span>, I turn ideas into impactful digital products.
           </motion.p>
 
           <motion.div

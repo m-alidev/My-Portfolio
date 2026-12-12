@@ -1,7 +1,32 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef, useState } from "react";
-import { ExternalLink, Github, Smartphone, Globe, Apple, PlayCircle, ArrowRight } from "lucide-react";
+import { ExternalLink, Github, Smartphone, Globe, ArrowRight } from "lucide-react";
+
+const AppStoreIcon = () => (
+  <svg viewBox="0 0 24 24" className="w-[22px] h-[22px]" aria-hidden="true">
+    <defs>
+      <linearGradient id="app-store-gradient" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+        <stop stopColor="#42C7FF" />
+        <stop offset="1" stopColor="#0878F9" />
+      </linearGradient>
+    </defs>
+    <rect x="1" y="1" width="22" height="22" rx="6" fill="url(#app-store-gradient)" />
+    <path d="m8.3 6.2 7.4 12.1M15.7 6.2 8.3 18.3M6.8 14.1h10.4" fill="none" stroke="white" strokeWidth="2.1" strokeLinecap="round" />
+  </svg>
+);
+
+const GooglePlayIcon = () => (
+  <svg viewBox="0 0 24 24" className="w-[22px] h-[22px]" aria-hidden="true">
+    <path d="M4.2 3.5c-.4.3-.7.8-.7 1.5v14c0 .7.3 1.2.7 1.5L12 12 4.2 3.5Z" fill="#00D7FE" />
+    <path d="m5 3 10.1 6.2L12 12 4.2 3.5C4.4 3.2 4.7 3 5 3Z" fill="#00F076" />
+    <path d="m15.1 9.2 4.3 2.6c.8.5.8 1.2 0 1.7l-4.3 2.6L12 12l3.1-2.8Z" fill="#FF3A44" />
+    <path d="m5 21 10.1-6.2L12 12l-7.8 8.5c.2.3.5.5.8.5Z" fill="#FFD000" />
+  </svg>
+);
+
+const mosqueProjectImage =
+  "https://images.unsplash.com/photo-1722189444772-4b3854ee7fcc?w=600&h=400&fit=crop";
 
 const projects = [
   {
@@ -65,7 +90,7 @@ const projects = [
     platform: "iOS & Android",
     description:
       "Islamic app for Wycombe Islamic Centre: namaz times, Islamic dates & events, Ramadan timings, azan & jamat notifications, hadith notifications, message to alim, qibla direction.",
-    image: "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600&h=400&fit=crop",
+    image: mosqueProjectImage,
     technologies: ["React Native CLI", "Redux", "Firebase", "OneSignal"],
     features: ["Islamic Events", "Azan & Jamat Alerts", "Message to Alim", "Qibla Compass"],
     links: {
@@ -112,7 +137,7 @@ const projects = [
     platform: "iOS & Android",
     description:
       "Islamic centre app with namaz times, Islamic dates & events, Ramadan timings, azan & jamat notifications, hadith notifications, message to alim, and qibla direction.",
-    image: "https://images.unsplash.com/photo-1585036156171-64a10382d696?w=600&h=400&fit=crop",
+    image: mosqueProjectImage,
     technologies: ["React Native CLI", "Redux", "Firebase", "OneSignal"],
     features: ["Prayer Times", "Ramadan Timings", "Hadith Notifications", "Qibla Direction"],
     links: {
@@ -126,7 +151,7 @@ const projects = [
     platform: "iOS & Android",
     description:
       "Islamic community app with namaz times, Islamic dates & events, Ramadan timings, azan & jamat notifications, hadith alerts, message to alim, and qibla direction.",
-    image: "https://images.unsplash.com/photo-1544427920-c49ccfb85579?w=600&h=400&fit=crop",
+    image: mosqueProjectImage,
     technologies: ["React Native CLI", "Redux", "Firebase", "OneSignal"],
     features: ["Namaz & Jamat Times", "Ramadan Timings", "Hadith Notifications", "Qibla Direction"],
     links: {
@@ -184,7 +209,7 @@ const projects = [
     platform: "iOS & Android",
     description:
       "Islamic community app featuring namaz times, Islamic dates & events, Ramadan timings, azan & jamat notifications, hadith notifications, message to alim, and qibla direction.",
-    image: "https://images.unsplash.com/photo-1578898887938-7d8232b6af25?w=600&h=400&fit=crop",
+    image: mosqueProjectImage,
     technologies: ["React Native CLI", "Redux", "Firebase", "OneSignal"],
     features: ["Namaz Times", "Islamic Events", "Hadith Alerts", "Qibla Direction"],
     links: {
@@ -198,7 +223,7 @@ const projects = [
     platform: "iOS & Android",
     description:
       "Islamic app with namaz times, Islamic dates & events, Ramadan timings, azan & jamat notifications, hadith notifications, message to alim, and qibla direction for the community.",
-    image: "https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=600&h=400&fit=crop",
+    image: mosqueProjectImage,
     technologies: ["React Native CLI", "Redux", "Firebase", "OneSignal"],
     features: ["Prayer & Jamat Times", "Ramadan Timings", "Hadith Notifications", "Qibla Direction"],
     links: {
@@ -357,7 +382,7 @@ export const Projects = () => {
                       className="p-2 rounded-lg bg-muted/50 text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
                       title="App Store"
                     >
-                      <Apple size={18} />
+                      <AppStoreIcon />
                     </a>
                   )}
                   {project.links.playStore && (
@@ -366,7 +391,7 @@ export const Projects = () => {
                       className="p-2 rounded-lg bg-muted/50 text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
                       title="Play Store"
                     >
-                      <PlayCircle size={18} />
+                      <GooglePlayIcon />
                     </a>
                   )}
                   {project.links.live && (
