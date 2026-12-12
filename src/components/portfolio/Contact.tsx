@@ -4,6 +4,10 @@ import { useRef, useState } from "react";
 import { Send, Mail, MapPin, Phone, Github, Linkedin } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
+const contactEmail = "alikhandev73@gmail.com";
+const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${contactEmail}`;
+const contactPhone = "+923021540073";
+
 export const Contact = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
@@ -22,7 +26,7 @@ export const Contact = () => {
     setIsSubmitting(true);
 
     try {
-      const response = await fetch("https://formsubmit.co/ajax/alikhandev73@gmail.com", {
+      const response = await fetch(`https://formsubmit.co/ajax/${contactEmail}`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -31,6 +35,7 @@ export const Contact = () => {
         body: JSON.stringify({
           name: formData.name,
           email: formData.email,
+          _replyto: formData.email,
           subject: formData.subject,
           message: formData.message,
           _subject: `Portfolio Contact: ${formData.subject}`,
@@ -65,15 +70,15 @@ export const Contact = () => {
   };
 
   const contactInfo = [
-    { icon: Mail, label: "Email", value: "alikhandev73@gmail.com", href: "https://mail.google.com/mail/?view=cm&fs=1&to=alikhandev73@gmail.com" },
-    { icon: Phone, label: "Phone", value: "+92 302 1540073", href: "tel:+923021540073" },
-    { icon: MapPin, label: "Location", value: "Lahore, Punjab, Pakistan", href: "#" },
+    { icon: Mail, label: "Email", value: contactEmail, href: gmailComposeUrl },
+    { icon: Phone, label: "Phone", value: "+92 302 1540073", href: `tel:${contactPhone}` },
+    { icon: MapPin, label: "Location", value: "Lahore, Punjab, Pakistan", href: "https://www.google.com/maps/place/Lahore,+Punjab,+Pakistan" },
   ];
 
   const socialLinks = [
     { icon: Github, href: "https://github.com/m-alidev", label: "GitHub" },
     { icon: Linkedin, href: "https://www.linkedin.com/in/muhammad-ali-821b06245/", label: "LinkedIn" },
-    { icon: Mail, href: "https://mail.google.com/mail/?view=cm&fs=1&to=alikhandev73@gmail.com", label: "Email" },
+    { icon: Mail, href: gmailComposeUrl, label: "Email" },
   ];
 
   const formFieldClassName =
@@ -123,6 +128,8 @@ export const Contact = () => {
                 <a
                   key={item.label}
                   href={item.href}
+                  target={item.label === "Email" ? "_blank" : undefined}
+                  rel={item.label === "Email" ? "noopener noreferrer" : undefined}
                   className="flex items-center gap-4 p-4 rounded-xl bg-muted/30 hover:bg-muted/50 transition-colors group"
                 >
                   <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
