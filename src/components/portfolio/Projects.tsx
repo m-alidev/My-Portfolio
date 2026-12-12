@@ -112,7 +112,7 @@ const projects = [
     platform: "iOS & Android",
     description:
       "Islamic centre app with namaz times, Islamic dates & events, Ramadan timings, azan & jamat notifications, hadith notifications, message to alim, and qibla direction.",
-    image: "https://images.unsplash.com/photo-1771476831143-a0679d72abfa?w=600&h=400&fit=crop",
+    image: "https://images.unsplash.com/photo-1585036156171-64a10382d696?w=600&h=400&fit=crop",
     technologies: ["React Native CLI", "Redux", "Firebase", "OneSignal"],
     features: ["Prayer Times", "Ramadan Timings", "Hadith Notifications", "Qibla Direction"],
     links: {
@@ -126,7 +126,7 @@ const projects = [
     platform: "iOS & Android",
     description:
       "Islamic community app with namaz times, Islamic dates & events, Ramadan timings, azan & jamat notifications, hadith alerts, message to alim, and qibla direction.",
-    image: "https://images.unsplash.com/photo-1758441715010-39c0797a670b?w=600&h=400&fit=crop",
+    image: "https://images.unsplash.com/photo-1544427920-c49ccfb85579?w=600&h=400&fit=crop",
     technologies: ["React Native CLI", "Redux", "Firebase", "OneSignal"],
     features: ["Namaz & Jamat Times", "Ramadan Timings", "Hadith Notifications", "Qibla Direction"],
     links: {
@@ -184,7 +184,7 @@ const projects = [
     platform: "iOS & Android",
     description:
       "Islamic community app featuring namaz times, Islamic dates & events, Ramadan timings, azan & jamat notifications, hadith notifications, message to alim, and qibla direction.",
-    image: "https://images.unsplash.com/photo-1761056835725-47bd7658df37?w=600&h=400&fit=crop",
+    image: "https://images.unsplash.com/photo-1578898887938-7d8232b6af25?w=600&h=400&fit=crop",
     technologies: ["React Native CLI", "Redux", "Firebase", "OneSignal"],
     features: ["Namaz Times", "Islamic Events", "Hadith Alerts", "Qibla Direction"],
     links: {
@@ -198,7 +198,7 @@ const projects = [
     platform: "iOS & Android",
     description:
       "Islamic app with namaz times, Islamic dates & events, Ramadan timings, azan & jamat notifications, hadith notifications, message to alim, and qibla direction for the community.",
-    image: "https://images.unsplash.com/photo-1761939997902-af6f2d9e86ba?w=600&h=400&fit=crop",
+    image: "https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=600&h=400&fit=crop",
     technologies: ["React Native CLI", "Redux", "Firebase", "OneSignal"],
     features: ["Prayer & Jamat Times", "Ramadan Timings", "Hadith Notifications", "Qibla Direction"],
     links: {

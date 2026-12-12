@@ -22,7 +22,7 @@ export const Contact = () => {
     setIsSubmitting(true);
 
     try {
-      const response = await fetch("https://formsubmit.co/ajax/muhammadalidev73@gmail.com", {
+      const response = await fetch("https://formsubmit.co/ajax/alikhandev73@gmail.com", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -73,7 +73,7 @@ export const Contact = () => {
   const socialLinks = [
     { icon: Github, href: "https://github.com/m-alidev", label: "GitHub" },
     { icon: Linkedin, href: "https://www.linkedin.com/in/muhammad-ali-821b06245/", label: "LinkedIn" },
-    { icon: Mail, href: "https://mail.google.com/mail/?view=cm&fs=1&to=muhammadalidev73@gmail.com", label: "Email" },
+    { icon: Mail, href: "https://mail.google.com/mail/?view=cm&fs=1&to=alikhandev73@gmail.com", label: "Email" },
   ];
 
   const formFieldClassName =
