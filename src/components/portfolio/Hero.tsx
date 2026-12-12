@@ -94,7 +94,7 @@ export const Hero = () => {
             {[
               { icon: Github, href: "https://github.com/m-alidev", label: "GitHub" },
               { icon: Linkedin, href: "https://www.linkedin.com/in/muhammad-ali-821b06245/", label: "LinkedIn" },
-              { icon: Mail, href: "https://mail.google.com/mail/?view=cm&fs=1&to=muhammadalidev73@gmail.com", label: "Email" },
+              { icon: Mail, href: "https://mail.google.com/mail/?view=cm&fs=1&to=alikhandev73@gmail.com", label: "Email" },
             ].map((social) => (
               <motion.a
                 key={social.label}

@@ -65,7 +65,7 @@ export const Contact = () => {
   };
 
   const contactInfo = [
-    { icon: Mail, label: "Email", value: "muhammadalidev73@gmail.com", href: "https://mail.google.com/mail/?view=cm&fs=1&to=muhammadalidev73@gmail.com" },
+    { icon: Mail, label: "Email", value: "alikhandev73@gmail.com", href: "https://mail.google.com/mail/?view=cm&fs=1&to=alikhandev73@gmail.com" },
     { icon: Phone, label: "Phone", value: "+92 302 1540073", href: "tel:+923021540073" },
     { icon: MapPin, label: "Location", value: "Lahore, Punjab, Pakistan", href: "#" },
   ];
