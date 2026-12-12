@@ -32,7 +32,7 @@ export const Footer = () => {
             className="text-xl font-bold gradient-text"
             whileHover={{ scale: 1.05 }}
           >
-            Ali's Portfolio
+            Ali Khan
           </motion.a> */}
 
           <p className="text-muted-foreground text-sm flex items-center gap-1">

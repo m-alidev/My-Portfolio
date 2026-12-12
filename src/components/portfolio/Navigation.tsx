@@ -37,7 +37,7 @@ export const Navigation = () => {
           className="text-2xl font-bold gradient-text"
           whileHover={{ scale: 1.05 }}
         >
-          Ali's Portfolio
+          Ali Khan
         </motion.a>
 
         {/* Desktop Navigation */}
